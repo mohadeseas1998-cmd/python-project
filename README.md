@@ -1,2 +1,3 @@
-# python-project
-A collection of Python projects and useful coding experiments.
+
+print("Hello, GitHub!")
+print("My Python journey starts here.")
